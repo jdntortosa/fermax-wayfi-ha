@@ -33,7 +33,16 @@ for the full protocol writeup and the exact byte offsets involved.
 
 ## Installation
 
+### Via HACS
+
+1. In HACS, search for **Fermax Way-Fi (UMEye/Quvii)** and install it, then
+   restart Home Assistant.
+2. Settings → Devices & Services → **Add Integration** → search for
+   "Fermax Way-Fi".
+
 ### Via HACS (custom repository)
+
+Fallback if the integration doesn't show up in the HACS search:
 
 1. HACS → the "⋮" menu (top right) → **Custom repositories**.
 2. Add `https://github.com/jdntortosa/fermax-wayfi-ha`, category
